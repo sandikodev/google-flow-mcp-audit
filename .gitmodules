@@ -1,0 +1,30 @@
+[submodule "repos/ParkSangGwon--google-flow-mcp"]
+	path = repos/ParkSangGwon--google-flow-mcp
+	url = https://github.com/ParkSangGwon/google-flow-mcp.git
+[submodule "repos/miyakejima--google-flow-mcp"]
+	path = repos/miyakejima--google-flow-mcp
+	url = https://github.com/miyakejima/google-flow-mcp.git
+[submodule "repos/GTAI-1--flow-mcp"]
+	path = repos/GTAI-1--flow-mcp
+	url = https://github.com/GTAI-1/flow-mcp.git
+[submodule "repos/MuntasirMalek--google_flow_on_antigravity"]
+	path = repos/MuntasirMalek--google_flow_on_antigravity
+	url = https://github.com/MuntasirMalek/google_flow_on_antigravity.git
+[submodule "repos/LeoSzn12--google-flow-mcp-v4"]
+	path = repos/LeoSzn12--google-flow-mcp-v4
+	url = https://github.com/LeoSzn12/google-flow-mcp-v4.git
+[submodule "repos/RohaanA--google-flow-mcp"]
+	path = repos/RohaanA--google-flow-mcp
+	url = https://github.com/RohaanA/google-flow-mcp.git
+[submodule "repos/TMSSS05--google-flow-browser-mcp"]
+	path = repos/TMSSS05--google-flow-browser-mcp
+	url = https://github.com/TMSSS05/google-flow-browser-mcp.git
+[submodule "repos/vynnlee--google-flow-mcp"]
+	path = repos/vynnlee--google-flow-mcp
+	url = https://github.com/vynnlee/google-flow-mcp.git
+[submodule "repos/hitjcl--google-flow-mcp"]
+	path = repos/hitjcl--google-flow-mcp
+	url = https://github.com/hitjcl/google-flow-mcp.git
+[submodule "repos/Dilantha-Wijesinghe--google-flow-mcp"]
+	path = repos/Dilantha-Wijesinghe--google-flow-mcp
+	url = https://github.com/Dilantha-Wijesinghe/google-flow-mcp.git
